@@ -17,7 +17,7 @@ All copy lives in `src/data/`. Components never need to change for content updat
 | File | What it holds |
 | --- | --- |
 | `projects.js` | Project cards and filter categories. **To add a project, copy an object and edit it.** `featured: true` makes it the wide card. |
-| `experience.js` | Timeline entries. |
+| `experience.js` | Timeline entries, education, certifications, languages. |
 | `profile.js` | Name, tagline, links, stats, the three pillars, skill chips. |
 | `sections.js` | Nav items / section ids. |
 

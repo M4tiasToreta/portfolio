@@ -24,7 +24,7 @@ export default function About() {
         <p className="kicker mono">01 · about</p>
         <h2 id="about-title">Where software, AI and energy meet</h2>
         <p className="section__lead">
-          I spend my days making LLMs dependable inside real products. In parallel I'm finishing Electrical Engineering at UTFPR. I want to build what sits in the overlap.
+          I make LLMs dependable inside real products, working remotely with US-based teams. I build new solutions where software, AI and electrical engineering meet.
         </p>
       </header>
 

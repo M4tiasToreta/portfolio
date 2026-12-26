@@ -24,9 +24,9 @@ export const projects = [
     year: '2024 – now',
     status: 'At Wiley',
     summary:
-      'The AI core of an enterprise AI product: multi-model orchestration, context and instruction engineering, and a curated toolset per use case, integrated with production systems and real user data. Reached 30% adoption among target users with strongly positive feedback.',
+      'The AI core of an enterprise AI product: multi-model orchestration, context and instruction engineering, a curated toolset per use case, and an audited token flow on AWS Bedrock, integrated with production systems and real user data. Reached 30% adoption among target users with strongly positive feedback.',
     highlights: ['Multi-model orchestration', 'Accuracy & tool curation', 'Privacy, token & cost by design'],
-    stack: ['LLMs', 'Agents', 'MCP', 'RAG', 'C# / .NET', 'Python', 'Kafka'],
+    stack: ['LLMs', 'Agents', 'MCP', 'RAG', 'AWS Bedrock', 'C# / .NET', 'Python', 'Kafka'],
   },
   {
     title: 'AI-native SDLC harnesses',
@@ -34,8 +34,8 @@ export const projects = [
     year: 'Ongoing',
     status: 'Personal + work',
     summary:
-      'Agentic workflows that take a ticket end to end: refine the backlog item, implement, generate tests and review the change, leaving the developer in control of every step.',
-    stack: ['Agents', 'Coding agents', 'AI code review', 'Test generation'],
+      'Agentic workflows that take a ticket end to end: refine the backlog item, implement, generate tests and review the change, leaving the developer in control of every step. The one I built at work is used by ~80% of my team.',
+    stack: ['Claude Code', 'GitHub Copilot', 'Coding agents', 'AI code review', 'Test generation'],
   },
   {
     title: 'PDF RAG MCP server',

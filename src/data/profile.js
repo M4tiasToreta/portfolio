@@ -4,7 +4,7 @@ export const profile = {
   firstName: 'Matias',
   role: 'AI Software Engineer',
   tagline:
-    'I build the systems that make LLMs useful in production: enterprise AI, agents, MCP & RAG, and AI-native developer workflows.',
+    'I build the systems that make LLMs useful in production: multi-model orchestration, agents, MCP & RAG, token and cost control, and AI-native developer workflows.',
   location: 'Curitiba, Brazil · Remote / relocation',
   citizenship: 'Brazilian & Italian (EU) citizen',
   email: 'toretamatias218@gmail.com',
@@ -14,27 +14,26 @@ export const profile = {
   },
   cv: [
     { label: 'CV (EN)', href: '/cv/Matias_Toreta_CV_EN.pdf' },
-    { label: 'CV (PT)', href: '/cv/Matias_Toreta_CV_PT.pdf' },
   ],
 }
 
 export const stats = [
-  { value: '5+', label: 'years shipping software' },
-  { value: '30%', label: 'adoption of the enterprise AI product I build' },
-  { value: '3', label: 'disciplines: software, AI, electrical eng.' },
-  { value: '4', label: 'languages: PT, EN, IT, FR' },
+  { value: '7', label: 'years across research and software engineering' },
+  { value: '30%', label: 'adoption of the enterprise AI product I help build' },
+  { value: '~80%', label: 'of my team uses the SDLC harness I built' },
+  { value: '1M', label: 'users served by a checkout I redesigned' },
 ]
 
 export const pillars = [
   {
     key: 'software',
     title: 'Software',
-    text: 'Five years of backend engineering: event-driven microservices in C#/.NET, Python and Rails, Kafka, AWS, Kubernetes.',
+    text: 'Event-driven microservices in C#/.NET, Python and Rails, on Kafka, AWS and Kubernetes. I design new systems and modernize legacy ones step by step.',
   },
   {
     key: 'ai',
     title: 'AI',
-    text: 'Model orchestration, context engineering, MCP tools and RAG, built for accuracy, privacy and cost in real products.',
+    text: 'Model orchestration, context engineering, MCP tools, RAG and token control on AWS Bedrock, built for accuracy, privacy and cost in real products.',
   },
   {
     key: 'ee',
@@ -46,18 +45,18 @@ export const pillars = [
 export const skills = [
   {
     group: 'AI engineering',
-    items: ['LLM architecture', 'Multi-model orchestration', 'Agents & tool use', 'MCP', 'RAG & embeddings', 'Context engineering', 'Prompt & instruction design', 'Accuracy tuning', 'Token & cost optimization'],
+    items: ['LLM architecture', 'Multi-model orchestration', 'Agents & tool use', 'MCP', 'RAG & embeddings', 'Context engineering', 'Prompt & instruction design', 'Accuracy tuning', 'Token & cost optimization', 'AI data privacy'],
   },
   {
     group: 'AI-native SDLC',
-    items: ['SDLC harnesses', 'Refinement agents', 'Coding agents', 'AI test generation', 'AI code review'],
+    items: ['SDLC harnesses', 'Refinement agents', 'Coding agents', 'AI test generation', 'AI code review', 'Claude Code', 'GitHub Copilot'],
   },
   {
     group: 'Engineering',
-    items: ['C# / .NET', 'Python', 'Ruby on Rails', 'Kafka', 'Microservices', 'AWS', 'Docker', 'Kubernetes', 'MongoDB', 'PostgreSQL', 'Elasticsearch'],
+    items: ['C# / .NET', 'Python', 'C++', 'Ruby on Rails', 'Kafka', 'Event-driven', 'Microservices', 'Strangler pattern', 'CI/CD', 'AWS', 'Docker', 'Kubernetes', 'SQL & NoSQL', 'MongoDB', 'PostgreSQL', 'Elasticsearch', 'pandas', 'scikit-learn'],
   },
   {
     group: 'Electrical',
-    items: ['Building installations', 'Power systems', 'Automation', 'Load & demand', 'Lightning protection'],
+    items: ['Building installations', 'Power systems', 'Automation', 'Electronics', 'Mechatronics', 'Load & demand', 'Lightning protection'],
   },
 ]

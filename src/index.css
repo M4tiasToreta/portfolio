@@ -683,6 +683,17 @@ main {
   color: var(--mint);
   font-weight: 500;
 }
+.tl-item__sub {
+  margin: 18px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.tl-item__sub + .tl-item__points {
+  margin-top: 8px;
+}
 .tl-item__points {
   margin: 12px 0 14px;
   display: grid;
@@ -701,6 +712,25 @@ main {
   width: 6px;
   height: 2px;
   background: var(--mint);
+}
+
+/* Certifications, education, languages */
+.creds {
+  max-width: 860px;
+  margin-top: 24px;
+}
+.creds__item {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #c3d4ca;
+}
+.creds__item strong {
+  font-weight: 600;
+  color: var(--text);
+}
+.creds__note {
+  font-size: 14px;
+  color: var(--muted);
 }
 
 /* ============================================================
